@@ -10,21 +10,21 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/markdown-remark": "7.3.9",
+    "@astrojs/markdown-remark": "7.3.10",
     "@astrojs/mdx": "^8.1.6",
-    "@astrojs/sitemap": "^3.7.5",
-    "@astrojs/starlight": "^0.43.1",
+    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/starlight": "^0.43.2",
     "@inox-tools/star-warp": "^2.0.0",
-    "astro": "7.4.12",
+    "astro": "7.4.13",
     "remark-custom-heading-id": "^2.0.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "prettier": "3.10.1",
     "prettier-plugin-astro": "1.1.2",
-    "sharp": "^0.35.5",
-    "starlight-links-validator": "^0.27.0",
+    "sharp": "^0.35.6",
+    "starlight-links-validator": "^0.27.1",
     "typescript": "6.0.3",
-    "wrangler": "^4.162.0"
+    "wrangler": "^4.169.1"
   }
 }
