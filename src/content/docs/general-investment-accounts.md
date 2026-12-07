@@ -192,7 +192,7 @@ If you want to learn more about why, or if you want to invest in ETFs or accumul
 
 Distributing funds pay out dividends as income, while accumulation funds use those dividends to buy more of the assets within the fund and increase the apparent capital value of the fund. This accumulation is [convenient in an ISA or pension](/index-funds/#acc-vs-inc) as it saves you effort (and potentially fees) in re-investing the dividends.
 
-However, dividend income is **still taxable** whether it is automatically reinvested or distributed, so when investing in a GIA, having dividends rolled into the fund value makes tracking your tax liabilities harder.
+However, in a GIA, dividend income is **still taxable** whether it is automatically reinvested or distributed. So when investing in a GIA, having dividends rolled into the fund value makes tracking your tax liabilities harder.
 
 Also, as the dividends reinvested in an accumulation fund are subject to income tax, this has to be added to the Section 104 pooled cost, otherwise the same money is taxed a second time as a capital gain when the holding is sold. 
 
@@ -204,9 +204,7 @@ For these reasons, when investing in a GIA it makes sense to use distributing ('
 
 ### Mutual funds (OEICs) or ETFs
 
-The main difference is that OEICs are always 'domiciled' (legally established) in the UK, while ETFs are domiciled overseas, generally in Ireland or Luxembourg. 
-
-Investing in an overseas fund has a number of implications when investing in a GIA. 
+The main difference is that OEICs are always 'domiciled' (legally established) in the UK, while ETFs are domiciled overseas, generally in Ireland or Luxembourg. Investing in an overseas fund has a number of implications when investing in a GIA, which we have listed below. 
 
 Note a fund's domicile is different from where the fund is listed, or what currency it's priced in. For example, an Irish-domiciled ETF bought in sterling on the London Stock Exchange is still an overseas fund. 
 
