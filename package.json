@@ -12,19 +12,19 @@
   "dependencies": {
     "@astrojs/markdown-remark": "7.3.10",
     "@astrojs/mdx": "^8.1.6",
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/sitemap": "^3.7.7",
     "@astrojs/starlight": "^0.43.2",
     "@inox-tools/star-warp": "^2.0.0",
-    "astro": "7.4.13",
+    "astro": "7.4.14",
     "remark-custom-heading-id": "^2.0.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "prettier-plugin-astro": "1.1.2",
     "sharp": "^0.35.6",
     "starlight-links-validator": "^0.27.1",
     "typescript": "6.0.3",
-    "wrangler": "^4.169.1"
+    "wrangler": "^4.171.0"
   }
 }
