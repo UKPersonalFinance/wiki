@@ -46,7 +46,7 @@ If you are currently at school or university, make your studies your priority, a
 
 If you've recently started building savings, or perhaps received a [lump sum](/lump-sum/), your first thought may be: can this provide some income?
 
-It makes sense to want to see some tangible benefit from your savings. But the issue with focusing on receiving 'passive income' from your savings is that by taking income out**of your investments rather than re-investing it, you lose some of the magic of compound growth. See the "dividend portfolios" section below for an example of the impact of this.
+It makes sense to want to see some tangible benefit from your savings. But the issue with focusing on receiving 'passive income' from your savings is that by taking income out of your investments rather than re-investing it, you lose some of the magic of compound growth. See the "dividend portfolios" section below for an example of the impact of this.
 
 Taking money out to spend now means having less money available in future. The more you take, the bigger the impact. It sounds obvious when stated that way but it's easy to miss.
 
