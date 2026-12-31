@@ -24,7 +24,7 @@
     "prettier-plugin-astro": "1.1.2",
     "sharp": "^0.35.6",
     "starlight-links-validator": "^0.27.2",
-    "typescript": "6.0.3",
+    "typescript": "7.1.2",
     "wrangler": "^4.173.1"
   }
 }
